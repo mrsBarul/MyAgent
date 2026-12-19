@@ -1,0 +1,9 @@
+[
+ {"id":"WF-01","name":"Финансовая сверка","owner":"Финансы","schedule":"weekdays","time":"09:00","criticality":"high","policy":"move_before","enabled":true},
+ {"id":"WF-02","name":"Резервное копирование","owner":"ИТ","schedule":"daily","time":"02:00","criticality":"high","policy":"keep","enabled":true},
+ {"id":"WF-03","name":"Отчёт руководителю","owner":"Аналитика","schedule":"monday","time":"10:00","criticality":"medium","policy":"move_after","enabled":true},
+ {"id":"WF-04","name":"Рассылка подрядчикам","owner":"Операции","schedule":"weekdays","time":"12:00","criticality":"medium","policy":"skip","enabled":true},
+ {"id":"WF-05","name":"Синхронизация справочников","owner":"ИТ","schedule":"daily","time":"05:00","criticality":"low","policy":"keep","enabled":true},
+ {"id":"WF-06","name":"Архивирование тикетов","owner":"Поддержка","schedule":"friday","time":"18:00","criticality":"low","policy":"move_after","enabled":true},
+ {"id":"WF-07","name":"Тестовая рассылка","owner":"ИТ","schedule":"daily","time":"15:00","criticality":"low","policy":"skip","enabled":false}
+]
